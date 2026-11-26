@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalScholar Study Abroad | Your Global Education Partner</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & Caveat for cursive hero script -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 for crisp icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '"Inter"', 'sans-serif'],
+                        inter: ['"Inter"', 'sans-serif'],
+                        cursive: ['"Caveat"', 'cursive'],
+                    },
+                colors: {
+                        navy: {
+                            950: '#071747',
+                            900: '#0c2266',
+                            800: '#122f85',
+                            700: '#1a42a8',
+                        },
+                        brand: {
+                            cyan: '#0d84d1',
+                            light: '#1294e8',
+                            sky: '#e6f4fd',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 30px -5px rgba(12, 34, 102, 0.08)',
+                        'card': '0 6px 20px -2px rgba(12, 34, 102, 0.12)',
+                        'glow': '0 8px 25px rgba(13, 132, 209, 0.35)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom animations and subtle world-map backgrounds */
+        .hero-bg {
+            background: radial-gradient(circle at 75% 35%, #d6ecfb 0%, #ebf6fe 42%, #f7fbff 75%, #ffffff 100%);
+        }
+        .cta-bottom-bg {
+            background: linear-gradient(135deg, #dff0fc 0%, #eef7fe 50%, #e1f1fd 100%);
+}
+        .destination-card:hover .dest-img {
+            transform: scale(1.08);
+        }
+        .destination-card:hover .arrow-btn {
+            background-color: #ffffff;
+            color: #0c2266;
+            transform: translateX(2px);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #0c2266;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 antialiased bg-white overflow-x-hidden">
+
+    <!-- 1. TOP UTILITY BAR -->
+    <div class="bg-[#0c2266] text-white text-xs py-2.5 px-4 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-2">
+            <!-- Left Address -->
+            <div class="flex items-start sm:items-center gap-2 text-center sm:text-left text-blue-100/95">
+                <i class="fa-solid fa-location-dot text-sky-400 mt-0.5 sm:mt-0 shrink-0"></i>
+            <span class="leading-snug">2nd Floor, Ravi Studios Building, 45-1/6, Eluru Road, Opposite Axis Bank, Lurdu Nagar, Gunadala, Vijayawada, Andhra Pradesh 520004</span>
+            </div>
+            
+            <!-- Right Contact & Social Icons -->
+            <div class="flex items-center gap-4 shrink-0">
+                <div class="flex items-center gap-2 font-medium">
+                    <i class="fa-solid fa-phone-volume text-sky-400"></i>
+                    <a href="tel:9966255779" class="hover:text-sky-300 transition">9966255779</a>
+                    <span class="text-white/40">|</span>
+                    <a href="tel:7799155779" class="hover:text-sky-300 transition">7799155779</a>
+                </div>
+                <a href="https://wa.me/919966255779" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-6 h-6 rounded-full bg-[#25D366] text-white flex items-center justify-center hover:scale-110 transition">
+                    <i class="fa-brands fa-whatsapp text-sm"></i>
+                </a>
+                <div class="h-3.5 w-[1px] bg-white/20"></div>
+                <div class="flex items-center gap-3 text-blue-100">
+                    <a href="#" aria-label="Facebook" class="hover:text-sky-400 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram" class="hover:text-sky-400 transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube" class="hover:text-sky-400 transition"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+<!-- 2. MAIN HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <!-- Left Logo -->
+            <a href="#" class="flex items-center gap-2.5 group shrink-0">
+                <!-- Custom SVG Graduation Cap + Globe Emblem -->
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#0c2266] to-[#0d84d1] p-0.5 shadow-sm flex items-center justify-center">
+                    <div class="w-full h-full bg-white rounded-[10px] flex items-center justify-center">
+                        <svg class="w-8 h-8" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Shield / Globe outline -->
+                            <path d="M24 4L6 12V24C6 34.5 13.7 43.2 24 46C34.3 43.2 42 34.5 42 24V12L24 4Z" stroke="#0c2266" stroke-width="3" fill="#eef7fe"/>
+                            <circle cx="24" cy="26" r="9" stroke="#0d84d1" stroke-width="2.2"/>
+                            <ellipse cx="24" cy="26" rx="4.5" ry="9" stroke="#0d84d1" stroke-width="1.8"/>
+                            <line x1="15" y1="26" x2="33" y2="26" stroke="#0d84d1" stroke-width="1.8"/>
+                            <!-- Graduation Cap -->
+                            <path d="M24 10L11 16L24 22L37 16L24 10Z" fill="#0c2266"/>
+                            <path d="M35 17V24" stroke="#0d84d1" stroke-width="2.2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xl sm:text-[22px] font-extrabold tracking-tight text-[#0c2266] leading-none">
+                        Global<span class="text-[#0d84d1]">Scholar</span>
+                    </span>
+                    <span class="text-[9.5px] font-bold tracking-[0.26em] text-[#0c2266]/80 uppercase mt-1">
+                STUDY ABROAD
+                    </span>
+                </div>
+            </a>
+
+            <!-- Center Desktop Nav Links -->
+            <nav class="hidden xl:flex items-center gap-6 text-[13.5px] font-semibold text-slate-700">
+                <a href="#" class="text-[#0c2266] font-bold relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-0.5 after:bg-[#0d84d1] after:rounded-full">Home</a>
+                <a href="#why-us" class="hover:text-[#0d84d1] transition py-1">About Us</a>
+                <div class="relative group">
+                    <a href="#destinations" class="hover:text-[#0d84d1] transition py-1 flex items-center gap-1">
+                        Study Destinations <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-[#0d84d1]"></i>
+                    </a>
+                </div>
+                <div class="relative group">
+                    <a href="#highlights" class="hover:text-[#0d84d1] transition py-1 flex items-center gap-1">
+                        Courses <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:text-[#0d84d1]"></i>
+                    </a>
+                </div>
+                <a href="#why-us" class="hover:text-[#0d84d1] transition py-1">Universities</a>
+                <a href="#highlights" class="hover:text-[#0d84d1] transition py-1">Our Services</a>
+                <a href="#testimonials" class="hover:text-[#0d84d1] transition py-1">Student Stories</a>
+                <a href="#destinations" class="hover:text-[#0d84d1] transition py-1">Blog</a>
+                <a href="#counselling-form" class="hover:text-[#0d84d1] transition py-1">Contact Us</a>
+</nav>
+
+            <!-- Right CTA & Mobile Menu Button -->
+            <div class="flex items-center gap-3">
+                <a href="#counselling-form" class="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-[#0d84d1] to-[#1294e8] hover:from-[#0b72b5] hover:to-[#0d84d1] text-white text-xs sm:text-sm font-semibold px-5 py-2.5 rounded-full shadow-md hover:shadow-glow transition-all duration-200">
+                    <span>Free Counselling</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="xl:hidden p-2.5 rounded-xl text-[#0c2266] hover:bg-sky-50 transition">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+<!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-100 px-6 py-4 shadow-lg">
+            <div class="flex flex-col space-y-3 text-sm font-semibold text-slate-700">
+                <a href="#" class="text-[#0d84d1] font-bold py-1">Home</a>
+                <a href="#why-us" class="hover:text-[#0d84d1] py-1">About Us</a>
+                <a href="#destinations" class="hover:text-[#0d84d1] py-1">Study Destinations</a>
+                <a href="#highlights" class="hover:text-[#0d84d1] py-1">Courses</a>
+                <a href="#why-us" class="hover:text-[#0d84d1] py-1">Universities</a>
+                <a href="#highlights" class="hover:text-[#0d84d1] py-1">Our Services</a>
+                <a href="#testimonials" class="hover:text-[#0d84d1] py-1">Student Stories</a>
+                <a href="#destinations" class="hover:text-[#0d84d1] py-1">Blog</a>
+                <a href="#counselling-form" class="hover:text-[#0d84d1] py-1">Contact Us</a>
+                <a href="#counselling-form" class="mt-2 inline-flex items-center justify-center gap-2 bg-[#0d84d1] text-white font-semibold px-5 py-3 rounded-full">
+                    Free Counselling <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+<!-- 3. HERO SECTION -->
+    <section class="relative hero-bg pt-8 sm:pt-12 pb-24 lg:pb-28 overflow-hidden">
+        <!-- Subtle World Map & Airplane Trails Watermark SVG -->
+        <svg class="absolute inset-0 w-full h-full pointer-events-none opacity-40" viewBox="0 0 1440 650" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Dotted World Continents Abstract Pattern -->
+            <g fill="#93c5fd" opacity="0.45">
+                <circle cx="620" cy="140" r="3"/><circle cx="635" cy="135" r="3"/><circle cx="650" cy="145" r="3"/><circle cx="665" cy="138" r="3"/>
+                <circle cx="630" cy="160" r="3"/><circle cx="645" cy="165" r="3"/><circle cx="660" cy="158" r="3"/><circle cx="675" cy="162" r="3"/>
+                <circle cx="640" cy="180" r="3"/><circle cx="655" cy="185" r="3"/><circle cx="670" cy="178" r="3"/><circle cx="685" cy="185" r="3"/>
+                <circle cx="750" cy="120" r="3"/><circle cx="765" cy="115" r="3"/><circle cx="780" cy="125" r="3"/><circle cx="795" cy="120" r="3"/>
+                <circle cx="760" cy="140" r="3"/><circle cx="775" cy="145" r="3"/><circle cx="790" cy="138" r="3"/><circle cx="805" cy="142" r="3"/>
+                <circle cx="840" cy="190" r="3"/><circle cx="855" cy="195" r="3"/><circle cx="870" cy="188" r="3"/><circle cx="885" cy="192" r="3"/>
+            </g>
+            <!-- Dashed Flight Arc -->
+            <path d="M560 220 Q 740 80 960 95" stroke="#60a5fa" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+        </svg>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 items-center">
+                
+                <!-- Left Column (6 cols) -->
+                <div class="lg:col-span-6 space-y-5 text-left">
+                    <div class="inline-flex items-center gap-2">
+                        <span class="text-xs sm:text-[13px] font-extrabold tracking-[0.16em] text-[#0d84d1] uppercase">
+                            YOUR GLOBAL EDUCATION PARTNER
+                        </span>
+                    </div>
+
+                    <h1 class="leading-[1.08] tracking-tight">
+                        <span class="block text-4xl sm:text-5xl xl:text-[56px] font-extrabold text-[#0c2266]">
+                            STUDY ABROAD
+                        </span>
+                        <span class="block text-2xl sm:text-3xl font-bold text-[#1285c9] my-1">
+                            WITH
+                        </span>
+                        <span class="block text-4xl sm:text-5xl xl:text-[54px] font-black text-[#0d84d1] tracking-tight">
+                            GLOBALSCHOLAR
+                        </span>
+                    </h1>
+<p class="text-slate-600 text-base sm:text-[17px] leading-relaxed max-w-xl font-medium">
+                        Expert guidance for admissions, student visa, accommodation and career support — all under one roof.
+                    </p>
+
+                    <!-- 4 Feature Mini-Badges in a row -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-1">
+                        <div class="flex items-center gap-2.5 bg-white/80 backdrop-blur-sm px-3 py-2.5 rounded-xl border border-sky-100 shadow-xs">
+                            <div class="w-8 h-8 rounded-lg bg-sky-50 text-[#0d84d1] flex items-center justify-center shrink-0 border border-sky-200">
+                                <i class="fa-solid fa-headset text-sm"></i>
+                            </div>
+                            <span class="text-[11.5px] font-bold text-[#0c2266] leading-tight">Free Counselling</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-white/80 backdrop-blur-sm px-3 py-2.5 rounded-xl border border-sky-100 shadow-xs">
+                            <div class="w-8 h-8 rounded-lg bg-sky-50 text-[#0d84d1] flex items-center justify-center shrink-0 border border-sky-200">
+                                <i class="fa-solid fa-file-signature text-sm"></i>
+                            </div>
+                            <span class="text-[11.5px] font-bold text-[#0c2266] leading-tight">University Admissions</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-white/80 backdrop-blur-sm px-3 py-2.5 rounded-xl border border-sky-100 shadow-xs">
+                            <div class="w-8 h-8 rounded-lg bg-sky-50 text-[#0d84d1] flex items-center justify-center shrink-0 border border-sky-200">
+ <i class="fa-solid fa-passport text-sm"></i>
+                            </div>
+                            <span class="text-[11.5px] font-bold text-[#0c2266] leading-tight">Student Visa Support</span>
+                        </div>
+                        <div class="flex items-center gap-2.5 bg-white/80 backdrop-blur-sm px-3 py-2.5 rounded-xl border border-sky-100 shadow-xs">
+                            <div class="w-8 h-8 rounded-lg bg-sky-50 text-[#0d84d1] flex items-center justify-center shrink-0 border border-sky-200">
+                                <i class="fa-solid fa-briefcase text-sm"></i>
+                            </div>
+                            <span class="text-[11.5px] font-bold text-[#0c2266] leading-tight">Internships &amp; Career Guidance</span>
+                        </div>
+                    </div>
+
+                    <!-- Two CTA Buttons Side by Side -->
+                    <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                        <a href="#counselling-form" class="inline-flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#0d84d1] to-[#1294e8] hover:from-[#0a6fb3] hover:to-[#0d84d1] text-white font-bold text-sm sm:text-[15px] px-7 py-3.5 rounded-full shadow-glow transition-all duration-200 transform hover:-translate-y-0.5">
+                            <span>Get Free Counselling</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+ <a href="https://wa.me/919966255779?text=Hello%20GlobalScholar!%20I%20would%20like%20free%20study%20abroad%20counselling." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 bg-white hover:bg-emerald-50 text-[#0c2266] font-bold text-sm sm:text-[15px] px-6 py-3.5 rounded-full border-2 border-[#0d84d1]/30 hover:border-[#25D366] shadow-sm transition-all duration-200">
+                            <i class="fa-brands fa-whatsapp text-[#25D366] text-xl"></i>
+                            <span>Chat on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Students + Scenic Landmarks Collage + Airplane + Cursive Badge -->
+                <div class="lg:col-span-6 relative">
+                    <!-- Top-Right Cursive Script Badge -->
+                    <div class="hidden sm:block absolute -top-4 right-2 z-30 text-right transform -rotate-3 select-none">
+                        <p class="font-cursive text-3xl xl:text-4xl font-bold text-[#0c2266] leading-none drop-shadow-sm">
+                            Global Education
+                        </p>
+                        <p class="font-cursive text-3xl xl:text-4xl font-bold text-[#0d84d1] leading-none">
+                            Brighter Careers
+                        </p>
+                    </div>
+<!-- Flying Airplane Icon with Trail -->
+                    <div class="absolute -top-6 left-1/3 z-30 animate-bounce" style="animation-duration: 4s;">
+                        <div class="bg-white/90 backdrop-blur-xs p-2.5 rounded-full shadow-md border border-sky-100 text-[#0d84d1] transform -rotate-12">
+                            <i class="fa-solid fa-plane-up text-xl"></i>
+                        </div>
+                    </div>
+
+                    <!-- Main Hero Visual Composition -->
+                    <div class="relative mx-auto max-w-lg lg:max-w-none">
+                        <!-- Scenic Landmarks Backdrop Collage -->
+                        <div class="grid grid-cols-3 gap-2.5 rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-sky-100 p-2">
+                            <!-- Landmark 1: Marina Bay / Modern Skyline -->
+                            <div class="relative h-56 sm:h-72 rounded-2xl overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=600&q=80" 
+                                     onerror="this.src='https://placehold.co/400x600/0c2266/ffffff?text=Singapore+Skyline'"
+                                     alt="Singapore Skyline" class="w-full h-full object-cover">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#0c2266]/60 via-transparent to-transparent"></div>
+                            </div>
+<!-- Landmark 2: Big Ben London & Sydney Opera -->
+                            <div class="relative h-56 sm:h-72 rounded-2xl overflow-hidden flex flex-col gap-2.5">
+                                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=600&q=80" 
+                                     onerror="this.src='https://placehold.co/400x300/0d84d1/ffffff?text=London+Big+Ben'"
+                                     alt="London Big Ben" class="w-full h-1/2 object-cover rounded-xl">
+                                <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=600&q=80" 
+                                     onerror="this.src='https://placehold.co/400x300/0c2266/ffffff?text=Sydney+Opera'"
+                                     alt="Sydney Opera House" class="w-full h-1/2 object-cover rounded-xl">
+                            </div>
+                            <!-- Landmark 3: Eiffel Tower & Colosseum -->
+                            <div class="relative h-56 sm:h-72 rounded-2xl overflow-hidden flex flex-col gap-2.5">
+                                <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=600&q=80" 
+                                     onerror="this.src='https://placehold.co/400x300/0d84d1/ffffff?text=Eiffel+Tower'"
+                                     alt="Eiffel Tower Paris" class="w-full h-1/2 object-cover rounded-xl">
+                                <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=600&q=80" 
+                                     onerror="this.src='https://placehold.co/400x300/0c2266/ffffff?text=Colosseum+Rome'"
+                                     alt="Rome Colosseum" class="w-full h-1/2 object-cover rounded-xl">
+                            </div>
+                        </div>
+ <!-- Foreground Smiling University Students Card Overlay -->
+                        <div class="relative -mt-36 sm:-mt-44 mx-4 sm:mx-8 z-20">
+                            <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-gradient-to-b from-sky-100 to-white">
+                                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=85" 
+                                     onerror="this.src='https://placehold.co/800x520/e6f4fd/0c2266?text=University+Students+GlobalScholar'"
+                                     alt="Smiling University Students Holding Books" 
+                                     class="w-full h-64 sm:h-72 object-cover object-center">
+                                <!-- Subtle Floating Badge on Students -->
+                                <div class="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur-md px-4 py-2.5 rounded-2xl shadow-md flex items-center justify-between">
+                                    <div class="flex items-center gap-2.5">
+                                        <span class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center font-bold text-sm">
+                                            <i class="fa-solid fa-graduation-cap"></i>
+                                        </span>
+                                        <div>
+                                            <p class="text-xs font-extrabold text-[#0c2266]">18+ Study Destinations</p>
+                                            <p class="text-[11px] text-slate-500 font-medium">100% Transparent Visa &amp; Admission Support</p>
+                                        </div>
+                                    </div>
+                                    <span class="bg-[#0d84d1] text-white text-[11px] font-bold px-3 py-1 rounded-full">
+                                        2026 Intakes Open
+                                    </span>
+</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Curved Blue Wave Divider at Bottom of Hero -->
+        <div class="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-none pointer-events-none">
+            <svg class="relative block w-full h-10 sm:h-14" viewBox="0 0 1440 80" preserveAspectRatio="none">
+                <path d="M0,25 C360,85 1080,-15 1440,45 L1440,80 L0,80 Z" fill="#0d84d1" opacity="0.2"></path>
+                <path d="M0,40 C420,90 1020,0 1440,55 L1440,80 L0,80 Z" fill="#ffffff"></path>
+            </svg>
+        </div>
+    </section>
+<!-- 4. QUICK HIGHLIGHTS BAR (BELOW HERO CURVE) -->
+    <section id="highlights" class="bg-white py-6 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-4">
+                <!-- Item 1 -->
+                <div class="flex items-center gap-4 p-3 rounded-2xl hover:bg-sky-50/70 transition">
+                    <div class="w-12 h-12 rounded-2xl bg-[#0c2266] text-white flex items-center justify-center shrink-0 shadow-sm">
+                        <i class="fa-solid fa-graduation-cap text-xl text-sky-300"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-[15px] font-extrabold text-[#0c2266]">Wide Range of Courses</h3>
+                        <p class="text-xs text-slate-500 font-medium mt-0.5">Undergraduate, Postgraduate &amp; Diploma</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="flex items-center gap-4 p-3 rounded-2xl hover:bg-sky-50/70 transition lg:border-l lg:border-slate-100 lg:pl-6">
+                    <div class="w-12 h-12 rounded-2xl bg-[#0d84d1] text-white flex items-center justify-center shrink-0 shadow-sm">
+                        <i class="fa-solid fa-globe text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-[15px] font-extrabold text-[#0c2266]">Top Universities</h3>
+                        <p class="text-xs text-slate-500 font-medium mt-0.5">Globally Recognized Institutions</p>
+                    </div>
+                </div>
+ <!-- Item 3 -->
+                <div class="flex items-center gap-4 p-3 rounded-2xl hover:bg-sky-50/70 transition lg:border-l lg:border-slate-100 lg:pl-6">
+                    <div class="w-12 h-12 rounded-2xl bg-[#0c2266] text-white flex items-center justify-center shrink-0 shadow-sm">
+                        <i class="fa-solid fa-users text-xl text-sky-300"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-[15px] font-extrabold text-[#0c2266]">End-to-End Support</h3>
+                        <p class="text-xs text-slate-500 font-medium mt-0.5">From Admission to Arrival</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="flex items-center gap-4 p-3 rounded-2xl hover:bg-sky-50/70 transition lg:border-l lg:border-slate-100 lg:pl-6">
+                    <div class="w-12 h-12 rounded-2xl bg-[#0d84d1] text-white flex items-center justify-center shrink-0 shadow-sm">
+                        <i class="fa-solid fa-chart-simple text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-[15px] font-extrabold text-[#0c2266]">Career Focused</h3>
+                        <p class="text-xs text-slate-500 font-medium mt-0.5">Internships &amp; Global Opportunities</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+<!-- 5. EXPLORE ALL STUDY DESTINATIONS SECTION -->
+    <section id="destinations" class="py-14 sm:py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Section Header -->
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
+                <div>
+                    <div class="flex items-center gap-2 mb-1.5">
+                        <i class="fa-solid fa-plane text-[#0d84d1] text-sm transform -rotate-12"></i>
+                        <span class="text-xs font-extrabold tracking-[0.16em] text-[#0d84d1] uppercase">
+                            STUDY DESTINATIONS
+                        </span>
+                        <svg class="w-28 h-4 text-sky-400" viewBox="0 0 120 16" fill="none">
+                            <path d="M2 12 Q 60 2 118 10" stroke="currentColor" stroke-width="1.8" stroke-dasharray="4 4"/>
+                        </svg>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-[#0c2266] tracking-tight">
+                        Explore All Study Destinations
+                    </h2>
+                </div>
+
+                <a href="#counselling-form" class="self-start sm:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full border-2 border-[#0d84d1]/40 hover:border-[#0d84d1] text-[#0c2266] hover:bg-[#0d84d1] hover:text-white text-xs sm:text-sm font-bold transition-all duration-200">
+                    <span>View All Countries</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+<!-- 3x6 Grid of 18 Countries (Rendered cleanly via JS for 100% precision and crisp custom SVG flags) -->
+            <div id="destinations-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                <!-- Cards injected by script below -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. WHY CHOOSE GLOBALSCHOLAR BANNER -->
+    <section id="why-us" class="bg-[#0c2266] py-14 sm:py-16 relative overflow-hidden">
+        <!-- Subtle decorative circles -->
+        <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-[#0d84d1]/15 blur-2xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-sky-400/10 blur-2xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-xs font-extrabold tracking-[0.18em] text-[#38bdf8] uppercase block mb-2">
+                    WHY CHOOSE GLOBALSCHOLAR
+                </span>
+                <h2 class="text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-white tracking-tight">
+                    Your Trusted Study Abroad Partner in Vijayawada
+                </h2>
+            </div>
+
+            <!-- 4 White Rounded Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-card hover:-translate-y-1 transition-all duration-200">
+                    <div class="flex items-center gap-3.5 mb-3">
+                        <div class="w-12 h-12 rounded-xl bg-[#0d84d1] text-white flex items-center justify-center shrink-0 shadow-sm">
+                            <i class="fa-solid fa-user-tie text-xl"></i>
+                        </div>
+                        <h3 class="text-base font-extrabold text-[#0c2266] leading-snug">
+                            Personalized<br>Counselling
+                        </h3>
+                    </div>
+                    <p class="text-[13px] text-slate-600 font-medium leading-relaxed">
+                        Career-focused guidance tailored to your profile
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-card hover:-translate-y-1 transition-all duration-200">
+                    <div class="flex items-center gap-3.5 mb-3">
+                        <div class="w-12 h-12 rounded-xl bg-[#0d84d1] text-white flex items-center justify-center shrink-0 shadow-sm">
+                            <i class="fa-solid fa-building-columns text-xl"></i>
+                        </div>
+                        <h3 class="text-base font-extrabold text-[#0c2266] leading-snug">
+                            Top<br>Universities
+                        </h3>
+                    </div>
+                    <p class="text-[13px] text-slate-600 font-medium leading-relaxed">
+                        Access to globally recognized institutions
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-card hover:-translate-y-1 transition-all duration-200">
+                    <div class="flex items-center gap-3.5 mb-3">
+                        <div class="w-12 h-12 rounded-xl bg-[#0d84d1] text-white flex items-center justify-center shrink-0 shadow-sm">
+                            <i class="fa-solid fa-stamp text-xl"></i>
+                        </div>
+                        <h3 class="text-base font-extrabold text-[#0c2266] leading-snug">
+                            Visa<br>Guidance
+                        </h3>
+                    </div>
+                    <p class="text-[13px] text-slate-600 font-medium leading-relaxed">
+                        Complete support for your student visa process
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-2xl p-6 shadow-card hover:-translate-y-1 transition-all duration-200">
+                    <div class="flex items-center gap-3.5 mb-3">
+                        <div class="w-12 h-12 rounded-xl bg-[#0d84d1] text-white flex items-center justify-center shrink-0 shadow-sm">
+                            <i class="fa-solid fa-award text-xl"></i>
+                        </div>
+                        <h3 class="text-base font-extrabold text-[#0c2266] leading-snug">
+                            Ongoing<br>Support
+                        </h3>
+                    </div>
+                    <p class="text-[13px] text-slate-600 font-medium leading-relaxed">
+                        From admission to arrival and beyond
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. STATS STRIP -->
+    <section class="bg-white py-9 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Stat 1 -->
+                <div class="flex items-center justify-center sm:justify-start gap-4 p-2">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-50 text-[#0d84d1] flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-users text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-black text-[#0c2266] leading-none">500+</div>
+                        <div class="text-xs font-semibold text-slate-500 mt-1">Students Counselled</div>
+                    </div>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="flex items-center justify-center sm:justify-start gap-4 p-2 lg:border-l lg:border-slate-200 lg:pl-8">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-50 text-[#0d84d1] flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-file-circle-check text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-black text-[#0c2266] leading-none">98%+</div>
+                        <div class="text-xs font-semibold text-slate-500 mt-1">Visa Guidance Support</div>
+                    </div>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="flex items-center justify-center sm:justify-start gap-4 p-2 lg:border-l lg:border-slate-200 lg:pl-8">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-50 text-[#0d84d1] flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-landmark text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-black text-[#0c2266] leading-none">Top</div>
+                        <div class="text-xs font-semibold text-slate-500 mt-1">Global Universities</div>
+                    </div>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="flex items-center justify-center sm:justify-start gap-4 p-2 lg:border-l lg:border-slate-200 lg:pl-8">
+                    <div class="w-12 h-12 rounded-2xl bg-sky-50 text-[#0d84d1] flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-earth-americas text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-black text-[#0c2266] leading-none">All Countries</div>
+                        <div class="text-xs font-semibold text-slate-500 mt-1">Study Destinations</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. STUDENT STORIES (TESTIMONIALS) -->
+    <section id="testimonials" class="bg-[#f8fafc] py-14 sm:py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Header -->
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9">
+                <div>
+                    <span class="text-xs font-extrabold tracking-[0.16em] text-[#0d84d1] uppercase block mb-1.5">
+                        STUDENT STORIES
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-[#0c2266] tracking-tight">
+                        Real Students. Real Journeys.
+                    </h2>
+                </div>
+                <a href="#counselling-form" class="self-start sm:self-auto inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border-2 border-[#0d84d1]/30 hover:border-[#0d84d1] text-[#0c2266] hover:bg-[#0d84d1] hover:text-white text-xs sm:text-sm font-bold shadow-xs transition-all duration-200">
+                    <span>View All Testimonials</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+
+            <!-- 3 Testimonial Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Testimonial 1: Bhavana Peram -->
+                <div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-100 flex flex-col justify-between hover:-translate-y-1 transition duration-200">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <!-- Official Multi-Color Google 'G' SVG -->
+                            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24">
+                                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+                            </svg>
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6 font-medium">
+                            "I got my Singapore student visa through GLOBALSCHOLAR. The team supported me throughout the process."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-3 border-t border-slate-100">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=150&q=80" 
+                             onerror="this.src='https://placehold.co/100x100/0c2266/ffffff?text=BP'"
+                             alt="Bhavana Peram" class="w-11 h-11 rounded-full object-cover border-2 border-sky-100">
+                        <div>
+                            <h4 class="text-sm font-extrabold text-[#0c2266]">Bhavana Peram</h4>
+                            <p class="text-xs font-semibold text-[#0d84d1]">Singapore</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2: Rohit Kumar -->
+                <div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-100 flex flex-col justify-between hover:-translate-y-1 transition duration-200">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24">
+                                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+                            </svg>
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6 font-medium">
+                            "Very professional and helpful team. They guided me in choosing the right university and course."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-3 border-t border-slate-100">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" 
+                             onerror="this.src='https://placehold.co/100x100/0c2266/ffffff?text=RK'"
+                             alt="Rohit Kumar" class="w-11 h-11 rounded-full object-cover border-2 border-sky-100">
+                        <div>
+                            <h4 class="text-sm font-extrabold text-[#0c2266]">Rohit Kumar</h4>
+                            <p class="text-xs font-semibold text-[#0d84d1]">Dubai</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3: Sravani Ch -->
+                <div class="bg-white rounded-2xl p-6 shadow-soft border border-slate-100 flex flex-col justify-between hover:-translate-y-1 transition duration-200">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <svg class="w-6 h-6 shrink-0" viewBox="0 0 24 24">
+                                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+                                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+                                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+                                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+                            </svg>
+                            <div class="flex items-center gap-1 text-amber-400 text-sm">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6 font-medium">
+                            "Excellent support from application to visa. Highly recommended for anyone planning to study abroad."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-3 border-t border-slate-100">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=150&q=80" 
+                             onerror="this.src='https://placehold.co/100x100/0c2266/ffffff?text=SC'"
+                             alt="Sravani Ch" class="w-11 h-11 rounded-full object-cover border-2 border-sky-100">
+                        <div>
+                            <h4 class="text-sm font-extrabold text-[#0c2266]">Sravani Ch</h4>
+                            <p class="text-xs font-semibold text-[#0d84d1]">Malta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. BOTTOM LEAD CAPTURE / CTA SECTION -->
+    <section id="counselling-form" class="cta-bottom-bg py-14 sm:py-16 relative overflow-hidden">
+        <!-- Decorative Dashed Paper-Plane Trail SVG -->
+        <svg class="hidden lg:block absolute bottom-8 left-1/3 w-72 h-24 text-[#0d84d1]/50 pointer-events-none" viewBox="0 0 300 100" fill="none">
+            <path d="M10 85 Q 110 95 160 55 T 275 20" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6"/>
+            <path d="M270 15 L292 18 L276 32 L278 23 Z" fill="#0d84d1"/>
+        </svg>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                
+                <!-- Left Column (6 cols) -->
+                <div class="lg:col-span-6 flex flex-col sm:flex-row items-start gap-5">
+                    <!-- Large Cyan Globe Wireframe Icon -->
+                    <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-3xl bg-white/80 backdrop-blur-xs shadow-sm border border-sky-200 flex items-center justify-center shrink-0 text-[#0d84d1]">
+                        <svg class="w-11 h-11 sm:w-12 sm:h-12" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="19" stroke="currentColor" stroke-width="2.5"/>
+                            <ellipse cx="24" cy="24" rx="9" ry="19" stroke="currentColor" stroke-width="2.2"/>
+                            <line x1="5" y1="24" x2="43" y2="24" stroke="currentColor" stroke-width="2.2"/>
+                            <path d="M8 14C13 16 18 17 24 17C30 17 35 16 40 14" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 34C13 32 18 31 24 31C30 31 35 32 40 34" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+
+                    <div class="space-y-3.5">
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0c2266] tracking-tight leading-tight">
+                            Ready to Start Your Global Journey?
+                        </h2>
+                        <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed max-w-md font-medium">
+                            Get free counselling from our expert team and take the first step towards your international education goals.
+                        </p>
+                        <div class="pt-1">
+                            <a href="#lead-name" class="inline-flex items-center gap-2.5 bg-gradient-to-r from-[#0d84d1] to-[#1294e8] hover:from-[#0a6fb3] hover:to-[#0d84d1] text-white font-bold text-sm px-7 py-3.5 rounded-full shadow-glow transition-all duration-200">
+                                <span>Get Free Counselling</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Elevated White Lead Form Card (6 cols) -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl border border-sky-100">
+                        <h3 class="text-xl font-extrabold text-[#0c2266]">
+                            Get a Free Counselling Session
+                        </h3>
+                        <p class="text-xs sm:text-[13px] text-slate-500 font-medium mt-1 mb-5">
+                            Fill in your details and our expert team will contact you shortly.
+                        </p>
+
+                        <!-- Interactive Feedback Banner (Hidden by default) -->
+                        <div id="form-feedback" class="hidden mb-4 p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs sm:text-sm font-semibold flex items-center justify-between">
+                            <div class="flex items-center gap-2.5">
+                                <i class="fa-solid fa-circle-check text-emerald-600 text-base"></i>
+                                <span id="feedback-text">Thank you! Our Vijayawada counselling team will reach out shortly.</span>
+                            </div>
+                            <button type="button" onclick="document.getElementById('form-feedback').classList.add('hidden')" class="text-emerald-600 hover:text-emerald-900">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </div>
+
+                        <form id="counselling-lead-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <!-- Your Name -->
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-3.5 flex items-center text-slate-400 pointer-events-none">
+                                        <i class="fa-regular fa-user text-sm"></i>
+                                    </span>
+                                    <input type="text" id="lead-name" required placeholder="Your Name" 
+                                           class="w-full pl-10 pr-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0d84d1] focus:bg-white transition">
+                                </div>
+
+                                <!-- Phone Number -->
+                                <div class="relative">
+                                    <span class="absolute inset-y-0 left-3.5 flex items-center text-slate-400 pointer-events-none">
+                                        <i class="fa-solid fa-phone text-sm"></i>
+                                    </span>
+                                    <input type="tel" id="lead-phone" required placeholder="Phone Number" 
+                                           class="w-full pl-10 pr-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0d84d1] focus:bg-white transition">
+                                </div>
+
+                                <!-- Interested Country Dropdown (All 18 Countries) -->
+                                <div class="relative">
+                                    <select id="lead-country" required 
+                                            class="w-full px-3.5 py-3 text-sm text-slate-700 bg-slate-50 border border-slate-200 rounded-xl appearance-none focus:outline-none focus:ring-2 focus:ring-[#0d84d1] focus:bg-white transition">
+                                        <option value="" disabled selected>Interested Country</option>
+                                        <option value="Singapore">Singapore</option>
+                                        <option value="Dubai">Dubai (UAE)</option>
+                                        <option value="Malta">Malta</option>
+                                        <option value="Mauritius">Mauritius</option>
+                                        <option value="Italy">Italy</option>
+                                        <option value="Germany">Germany</option>
+                                        <option value="France">France</option>
+                                        <option value="Switzerland">Switzerland</option>
+                                        <option value="USA">USA</option>
+                                        <option value="Canada">Canada</option>
+                                        <option value="Australia">Australia</option>
+                                        <option value="New Zealand">New Zealand</option>
+                                        <option value="Spain">Spain</option>
+                                        <option value="Netherlands">Netherlands</option>
+                                        <option value="Belgium">Belgium</option>
+                                        <option value="Poland">Poland</option>
+                                        <option value="Hungary">Hungary</option>
+                                        <option value="Czech Republic">Czech Republic</option>
+                                    </select>
+                                    <span class="absolute inset-y-0 right-3.5 flex items-center text-slate-400 pointer-events-none">
+                                        <i class="fa-solid fa-chevron-down text-xs"></i>
+                                    </span>
+                                </div>
+
+                                <!-- Select Course Dropdown -->
+                                <div class="relative">
+                                    <select id="lead-course" required 
+                                            class="w-full px-3.5 py-3 text-sm text-slate-700 bg-slate-50 border border-slate-200 rounded-xl appearance-none focus:outline-none focus:ring-2 focus:ring-[#0d84d1] focus:bg-white transition">
+                                        <option value="" disabled selected>Select Course</option>
+                                        <option value="Business & Management">Business &amp; Management (BBA / MBA)</option>
+                                        <option value="Hospitality & Tourism">Hospitality &amp; Tourism</option>
+                                        <option value="Engineering & Technology">Engineering &amp; Technology</option>
+                                        <option value="Computer Science & IT">Computer Science &amp; IT</option>
+                                        <option value="Medicine & Healthcare">Medicine &amp; Healthcare</option>
+                                        <option value="Design & Arts">Design &amp; Arts</option>
+                                        <option value="Diploma / Foundation">Diploma / Foundation Program</option>
+                                    </select>
+                                    <span class="absolute inset-y-0 right-3.5 flex items-center text-slate-400 pointer-events-none">
+                                        <i class="fa-solid fa-chevron-down text-xs"></i>
+                                    </span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="w-full flex items-center justify-center gap-2.5 bg-gradient-to-r from-[#0d84d1] to-[#1294e8] hover:from-[#0a6fb3] hover:to-[#0d84d1] text-white font-bold text-sm sm:text-[15px] py-3.5 rounded-full shadow-glow transition-all duration-200">
+                                <span>Get Free Counselling</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBTLE FOOTER -->
+    <footer class="bg-[#071747] text-blue-100/80 text-xs py-6 px-4 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+            <p>&copy; 2026 <strong class="text-white">GlobalScholar Study Abroad</strong>. All rights reserved.</p>
+            <p class="text-center sm:text-right">Eluru Road, Gunadala, Vijayawada, Andhra Pradesh 520004 &bull; +91 9966255779</p>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT: Destinations Data, Custom Crisp SVG Flags, Mobile Menu & Form Handling -->
+    <script>
+        // 1. Mobile Navigation Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // 2. Crisp Inline SVG Circular Flags for all 18 Countries
+        const flagsSVG = {
+            Singapore: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="16" fill="#EF3340"/><rect y="16" width="32" height="16" fill="#FFFFFF"/><circle cx="11" cy="8.5" r="4.5" fill="#FFFFFF"/><circle cx="12.6" cy="8.5" r="3.8" fill="#EF3340"/></svg>`,
+            Dubai: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect x="8" width="24" height="10.6" fill="#00732F"/><rect x="8" y="10.6" width="24" height="10.7" fill="#FFFFFF"/><rect x="8" y="21.3" width="24" height="10.7" fill="#000000"/><rect width="9" height="32" fill="#FF0000"/></svg>`,
+            Malta: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="16" height="32" fill="#FFFFFF"/><rect x="16" width="16" height="32" fill="#CF142B"/><path d="M6 5h2v2h2v2H8v2H6V9H4V7h2V5z" fill="#9CA3AF"/></svg>`,
+            Mauritius: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="8" fill="#EA2839"/><rect y="8" width="32" height="8" fill="#1A206D"/><rect y="16" width="32" height="8" fill="#FFD500"/><rect y="24" width="32" height="8" fill="#00A551"/></svg>`,
+            Italy: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="10.6" height="32" fill="#009246"/><rect x="10.6" width="10.7" height="32" fill="#FFFFFF"/><rect x="21.3" width="10.7" height="32" fill="#CE2B37"/></svg>`,
+            Germany: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="10.6" fill="#000000"/><rect y="10.6" width="32" height="10.7" fill="#DD0000"/><rect y="21.3" width="32" height="10.7" fill="#FFCE00"/></svg>`,
+            France: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="10.6" height="32" fill="#002395"/><rect x="10.6" width="10.7" height="32" fill="#FFFFFF"/><rect x="21.3" width="10.7" height="32" fill="#ED2939"/></svg>`,
+            Switzerland: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="32" fill="#D52B1E"/><rect x="13.5" y="7" width="5" height="18" fill="#FFFFFF"/><rect x="7" y="13.5" width="18" height="5" fill="#FFFFFF"/></svg>`,
+            USA: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="32" fill="#B22234"/><rect y="4.5" width="32" height="4.5" fill="#FFF"/><rect y="13.5" width="32" height="4.5" fill="#FFF"/><rect y="22.5" width="32" height="4.5" fill="#FFF"/><rect width="16" height="18" fill="#3C3B6E"/></svg>`,
+            Canada: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="8" height="32" fill="#FF0000"/><rect x="8" width="16" height="32" fill="#FFFFFF"/><rect x="24" width="8" height="32" fill="#FF0000"/><path d="M16 9l2 4h3l-2 3 1 3-4-1-4 1 1-3-2-3h3z" fill="#FF0000"/></svg>`,
+            Australia: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="32" fill="#00008B"/><rect width="15" height="15" fill="#012169"/><path d="M0 0l15 15M15 0L0 15" stroke="#FFF" stroke-width="2.5"/><path d="M7.5 0v15M0 7.5h15" stroke="#E4002B" stroke-width="3"/><circle cx="24" cy="10" r="1.5" fill="#FFF"/><circle cx="24" cy="23" r="1.8" fill="#FFF"/></svg>`,
+            'New Zealand': `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="32" fill="#00247D"/><rect width="15" height="15" fill="#012169"/><path d="M7.5 0v15M0 7.5h15" stroke="#CC142B" stroke-width="3"/><circle cx="24" cy="10" r="1.6" fill="#CC142B" stroke="#FFF" stroke-width="0.6"/><circle cx="24" cy="22" r="1.8" fill="#CC142B" stroke="#FFF" stroke-width="0.6"/></svg>`,
+            Spain: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="8" fill="#AA151B"/><rect y="8" width="32" height="16" fill="#F1BF00"/><rect y="24" width="32" height="8" fill="#AA151B"/><circle cx="11" cy="16" r="2.5" fill="#AA151B"/></svg>`,
+            Netherlands: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="10.6" fill="#AE1C28"/><rect y="10.6" width="32" height="10.7" fill="#FFFFFF"/><rect y="21.3" width="32" height="10.7" fill="#21468B"/></svg>`,
+            Belgium: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="10.6" height="32" fill="#000000"/><rect x="10.6" width="10.7" height="32" fill="#FDDA24"/><rect x="21.3" width="10.7" height="32" fill="#EF3340"/></svg>`,
+            Poland: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="16" fill="#FFFFFF"/><rect y="16" width="32" height="16" fill="#DC143C"/></svg>`,
+            Hungary: `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="10.6" fill="#CE2939"/><rect y="10.6" width="32" height="10.7" fill="#FFFFFF"/><rect y="21.3" width="32" height="10.7" fill="#477050"/></svg>`,
+            'Czech Republic': `<svg viewBox="0 0 32 32" class="w-full h-full"><rect width="32" height="16" fill="#FFFFFF"/><rect y="16" width="32" height="16" fill="#D7141A"/><polygon points="0,0 16,16 0,32" fill="#11457E"/></svg>`
+        };
+
+        // 3. Exact 18 Study Destinations Data
+        const destinations = [
+            {
+                name: 'Singapore',
+                tags: 'Hospitality, Business, More',
+                img: 'https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Dubai',
+                tags: 'Hospitality, Business, More',
+                img: 'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Malta',
+                tags: 'Business, Hospitality, More',
+                img: 'https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Mauritius',
+                tags: 'Hospitality, Tourism, More',
+                img: 'https://images.unsplash.com/photo-1542359649-31e03cd4d909?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Italy',
+                tags: 'Design, Business, Hospitality, More',
+                img: 'https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Germany',
+                tags: 'Engineering, Business, More',
+                img: 'https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'France',
+                tags: 'Business, Arts, More',
+                img: 'https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Switzerland',
+                tags: 'Hospitality, Business, More',
+                img: 'https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'USA',
+                tags: 'Business, Technology, More',
+                img: 'https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Canada',
+                tags: 'Business, Technology, More',
+                img: 'https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Australia',
+                tags: 'Business, IT, More',
+                img: 'https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'New Zealand',
+                tags: 'Business, Hospitality, More',
+                img: 'https://images.unsplash.com/photo-1507699622108-4be3abd695ad?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Spain',
+                tags: 'Business, Hospitality, More',
+                img: 'https://images.unsplash.com/photo-1543783207-ec64e4d95325?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Netherlands',
+                tags: 'Hospitality, Technology, More',
+                img: 'https://images.unsplash.com/photo-1534351590666-13e3e96b5017?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Belgium',
+                tags: 'Business, Hospitality, More',
+                img: 'https://images.unsplash.com/photo-1559113202-c916b8e44373?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Poland',
+                tags: 'Business, Technology, More',
+                img: 'https://images.unsplash.com/photo-1519197924294-4ba991a11128?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Hungary',
+                tags: 'Business, Medicine, More',
+                img: 'https://images.unsplash.com/photo-1541849546-216549ae216d?auto=format&fit=crop&w=500&q=80'
+            },
+            {
+                name: 'Czech Republic',
+                tags: 'Engineering, Business, More',
+                img: 'https://images.unsplash.com/photo-1541849546-216549ae216d?auto=format&fit=crop&w=500&q=80'
+            }
+        ];
+
+        // Update Czech Republic with distinct Prague Charles Bridge photo
+        destinations[17].img = 'https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=500&q=80';
+
+        // Render all 18 destination cards
+        const gridEl = document.getElementById('destinations-grid');
+        gridEl.innerHTML = destinations.map(dest => `
+            <div onclick="selectDestination('${dest.name}')" 
+                 class="destination-card cursor-pointer group rounded-2xl overflow-hidden bg-[#0c2266] shadow-card hover:shadow-xl transition-all duration-300 flex flex-col border border-slate-200/60">
+                <!-- Landmark Top Image -->
+                <div class="relative h-28 sm:h-32 overflow-hidden bg-slate-200">
+                    <img src="${dest.img}" 
+                         onerror="this.src='https://placehold.co/400x260/122f85/ffffff?text=${encodeURIComponent(dest.name)}'"
+                         alt="Study in ${dest.name}" 
+                         class="dest-img w-full h-full object-cover transition-transform duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-[#0c2266] via-[#0c2266]/20 to-transparent"></div>
+                </div>
+                
+                <!-- Dark Navy Card Body -->
+                <div class="p-3.5 pt-2.5 flex-1 flex flex-col justify-between text-white">
+                    <div class="flex items-center gap-2 mb-2">
+                        <div class="w-6 h-6 rounded-full overflow-hidden border border-white/80 shrink-0 shadow-xs">
+                            ${flagsSVG[dest.name]}
+                        </div>
+                        <h3 class="text-[14.5px] font-extrabold tracking-tight truncate">${dest.name}</h3>
+                    </div>
+                    
+                    <div class="flex items-end justify-between gap-2 mt-1">
+                        <p class="text-[11px] text-blue-200/90 leading-snug line-clamp-2 font-medium">
+                            ${dest.tags}
+                        </p>
+                        <span class="arrow-btn w-6 h-6 rounded-full bg-[#0d84d1] text-white flex items-center justify-center shrink-0 transition-all duration-200">
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        `).join('');
+
+        // 4. Clicking a destination card pre-fills the bottom counselling form and scrolls smoothly
+        function selectDestination(countryName) {
+            const countrySelect = document.getElementById('lead-country');
+            if (countrySelect) {
+                countrySelect.value = countryName;
+            }
+            const formSection = document.getElementById('counselling-form');
+            if (formSection) {
+                formSection.scrollIntoView({ behavior: 'smooth' });
+                setTimeout(() => {
+                    document.getElementById('lead-name').focus();
+                }, 600);
+            }
+        }
+
+        // 5. Lead Form Interactive Submission Feedback
+        const leadForm = document.getElementById('counselling-lead-form');
+        const feedbackBox = document.getElementById('form-feedback');
+        const feedbackText = document.getElementById('feedback-text');
+
+        leadForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('lead-name').value.trim();
+            const country = document.getElementById('lead-country').value;
+            const course = document.getElementById('lead-course').value;
+
+            feedbackText.textContent = `Thank you, ${name}! Your free counselling request for ${course} in ${country} has been received. Our team will call you shortly.`;
+            feedbackBox.classList.remove('hidden');
+            leadForm.reset();
+        });
+    </script>
+</body>
+</html>
